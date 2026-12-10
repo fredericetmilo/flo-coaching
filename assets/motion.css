@@ -1,0 +1,59 @@
+/* V2.5 — paramètres des micro-interactions, sans modification de disposition. */
+:root {
+  --motion-control-duration: 250ms;
+  --motion-photo-duration: 650ms;
+  --motion-photo-scale: 1.035;
+  --motion-arrow-offset: -4px;
+  --motion-easing: cubic-bezier(.22, 1, .36, 1);
+}
+.button {
+  transition: background-color var(--motion-control-duration) ease,
+    color var(--motion-control-duration) ease,
+    border-color var(--motion-control-duration) ease;
+}
+.back-to-top > span {
+  display: inline-block;
+  transition: transform var(--motion-control-duration) var(--motion-easing);
+}
+.back-to-top:focus-visible > span { transform: translateY(var(--motion-arrow-offset)); }
+.motion-border {
+  position: absolute;
+  left: -1px;
+  top: -1px;
+  width: calc(100% + 2px);
+  height: calc(100% + 2px);
+  overflow: visible;
+  pointer-events: none;
+  fill: none;
+  stroke: var(--aqua-plan-border);
+  stroke-width: 2px;
+}
+.monthly-plan-featured.motion-border-active::after { visibility: hidden; }
+@media (hover: hover) and (pointer: fine) {
+  .back-to-top:hover > span { transform: translateY(var(--motion-arrow-offset)); }
+  .florence-portrait, .wellbeing-photo:has(> img) {
+    overflow: hidden;
+    border-radius: var(--radius);
+  }
+  .florence-portrait > img, .wellbeing-photo > img {
+    transition: transform var(--motion-photo-duration) var(--motion-easing);
+  }
+  .florence-portrait:hover > img, .wellbeing-photo:hover > img {
+    transform: scale(var(--motion-photo-scale));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .button, .back-to-top > span, .florence-portrait > img, .wellbeing-photo > img {
+    transition: none;
+  }
+  .back-to-top:hover > span, .back-to-top:focus-visible > span,
+  .florence-portrait:hover > img, .wellbeing-photo:hover > img { transform: none; }
+}
+
+/* Attente des révélations : classes ajoutées seulement après initialisation JS. */
+.motion-pending { opacity: 0; }
+.monthly-plan-featured.motion-border-pending::after { visibility: hidden; }
+@media (prefers-reduced-motion: reduce) {
+  .motion-pending { opacity: 1; }
+  .monthly-plan-featured.motion-border-pending::after { visibility: visible; }
+}

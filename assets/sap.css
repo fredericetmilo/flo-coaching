@@ -1,0 +1,28 @@
+/* V2.4.2.1 : note discrète et visuels institutionnels dans le Footer. */
+.hero-sap { margin-top: .75rem; color: var(--muted); font-size: .9375rem; line-height: 1.6; }
+.one-off-pricing { min-width: 0; max-width: 18rem; }
+.sap-example { font-size: .9375rem; line-height: 1.6; }
+.sap-example a { display: inline-flex; min-width: 24px; min-height: 24px; justify-content: center; }
+.sap-conditions { margin-top: .75rem; max-width: 86ch; font-size: .9375rem; color: var(--muted); line-height: 1.65; }
+/* Visuels intégrés directement dans la colonne Coach Flo. */
+.footer-sap-visuals {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  max-width: 100%;
+}
+.footer-sap-visuals img {
+  flex: 0 0 auto;
+  width: auto;
+  height: 50px;
+  max-width: 100%;
+  object-fit: contain;
+}
+.site-footer .footer-sap-note {
+  margin-top: .75rem;
+  font-size: .9375rem;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,38 @@
+/* Section 08 uniquement. */
+.contact-section {
+  padding-block: var(--space-section);
+  background: var(--aqua-light);
+  color: var(--navy);
+}
+.contact-section-layout {
+  display: grid;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: center;
+}
+.contact-section-copy, .contact-section-photo { min-width: 0; }
+.contact-section-photo img { border-radius: var(--radius); }
+.contact-section-copy > p + p { margin-top: .75rem; }
+.contact-section-copy h2 + p { margin-top: 1rem; }
+.contact-section-area {
+  border-top: 1px solid var(--rule);
+  padding-top: .85rem;
+  margin-top: 1.25rem;
+}
+.contact-section-area h3 { font-size: 1.125rem; }
+.contact-section-area p { margin-top: .25rem; }
+.contact-section-copy .button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  margin-top: 1.25rem;
+  text-decoration: none;
+}
+@media (min-width: 900px) {
+  .contact-section-layout { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); }
+  .contact-section-photo { grid-column: 1; grid-row: 1; }
+  .contact-section-copy { grid-column: 2; grid-row: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .contact-section-copy .button { transition: none; }
+}

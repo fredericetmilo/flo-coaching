@@ -1,0 +1,47 @@
+{
+  "section": {
+    "eyebrow": "03 · Coaching et suivis",
+    "title": "Le mouvement, selon vos besoins.",
+    "intro": "Des séances individuelles ou en petit groupe, avec deux formules de suivi pour vous accompagner.",
+    "domainsLabel": "Les domaines de pratique",
+    "domains": ["Amincissement", "Tonification musculaire", "Réathlétisation", "Mobilités & étirements", "Pilates & Gym douce"],
+    "formatsLabel": "Les formats d’accompagnement",
+    "formats": ["Séances individuelles", "Duo sur demande", "Mini-groupe à partir de deux personnes"],
+    "formulasLabel": "Deux formules de suivi",
+    "commonLabel": "Dans les deux formules",
+    "commonIntro": "Un même suivi personnalisé, en complément de vos séances.",
+    "formulasLinkLabel": "Voir les formules",
+    "bookingLabel": "Réserver mon bilan offert"
+  },
+  "offers": [
+    {"id": "presentiel", "title": "Suivi présentiel", "frequency": "Une séance par semaine", "initialAssessment": "Bilan initial offert", "format": "Solo ou duo sur demande"},
+    {"id": "distance", "title": "Suivi à distance", "frequency": "Une séance par mois", "initialAssessment": "Bilan initial offert", "format": "Solo ou duo sur demande"}
+  ],
+  "commonFeatures": ["Programme personnalisé", "Bilan hebdomadaire", "Évolution du programme chaque mois", "Échanges WhatsApp six jours sur sept", "Vidéos de gestes techniques"],
+  "price": {
+    "sourceLabel": "à partir de 75 €",
+    "amountFrom": 75,
+    "currency": "EUR",
+    "unit": null,
+    "appliesTo": null,
+    "status": "unconfirmed",
+    "display": false
+  },
+  "destinations": {
+    "formulas": "#coaching-formules",
+    "booking": "#coaching-contact",
+    "futureCoachingPage": null,
+    "officialBookingUrl": null
+  },
+  "contact": {
+    "title": "Parlons de votre accompagnement.",
+    "intro": "Pour organiser votre bilan offert ou demander des renseignements, contactez Florence par e-mail ou par téléphone.",
+    "email": "coachflo69@yahoo.com",
+    "emailLabel": "Écrire à Florence",
+    "subject": "Bilan offert ou renseignements — Coaching et suivis",
+    "phone": "+33688686057",
+    "phoneLabel": "06 88 68 60 57",
+    "source": "Coordonnées publiques reprises dans l’inventaire éditorial V1.0 ; à confirmer avant publication."
+  },
+  "pendingConfirmation": ["Unité et attribution du tarif", "Modalité de la séance à distance, dont la visio", "Lien et outil de réservation définitifs", "Actualité des coordonnées avant publication"]
+}

@@ -1,0 +1,15 @@
+/* V2.4.3 : uniquement l’espacement horizontal du menu desktop. */
+@media (min-width: 900px) {
+  .site-header .navigation { gap: clamp(.75rem, 1.65vw, 1.5rem); }
+}
+
+/* Contact : bouton secondaire, distinct du CTA principal plein. */
+.site-header .navigation .button-small {
+  background: transparent;
+  color: var(--navy);
+  border-color: var(--navy);
+}
+.site-header .navigation .button-small:hover {
+  background: var(--aqua-light);
+  border-color: var(--navy);
+}

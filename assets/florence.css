@@ -1,0 +1,34 @@
+/* Section 04 exclusivement. Palette et typographie héritées de V0.2. */
+.florence-section { background: var(--aqua-light); padding-block: var(--space-section); }
+.florence-layout { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); grid-template-areas: "portrait heading" "portrait content"; column-gap: clamp(2.5rem, 6vw, 6rem); row-gap: 1.5rem; align-items: start; }
+.florence-layout > * { min-width: 0; }
+.florence-section h2, .florence-section h3, .florence-section p, .florence-section li { overflow-wrap: anywhere; }
+.florence-heading { grid-area: heading; }
+.florence-heading h2 { max-width: 24ch; }
+.florence-portrait { grid-area: portrait; width: 100%; max-width: 400px; align-self: center; }
+.florence-portrait img { width: 100%; height: auto; border-radius: var(--radius); }
+.florence-content { grid-area: content; }
+.florence-intro { color: var(--muted); max-width: 59ch; }
+.florence-intro p + p { margin-top: 0.85rem; }
+.florence-qualifications { margin-top: 1.8rem; }
+.florence-qualifications h3 { font-size: 1rem; font-weight: 700; }
+.florence-qualification-list { list-style: none; margin: 0.85rem 0 0; padding: 0; }
+.florence-qualification-list li { border-top: 1px solid var(--rule); padding-block: 0.85rem; }
+.florence-qualification-list strong { display: block; color: var(--navy); font-size: 1rem; font-weight: 700; line-height: 1.5; }
+.florence-qualification-list span { display: block; color: var(--muted); font-size: 0.875rem; margin-top: 0.2rem; }
+.florence-label { display: grid; grid-template-columns: 132px minmax(0, 1fr); align-items: center; gap: 1.25rem; border-top: 1px solid var(--rule); margin-top: 1rem; padding-top: 1.5rem; }
+.florence-label img { width: 100%; height: auto; }
+.florence-label h3 { font-size: 1.0625rem; font-weight: 700; line-height: 1.5; }
+.florence-label p { color: var(--muted); font-size: 0.9375rem; line-height: 1.65; margin-top: 0.5rem; }
+@media (min-width: 700px) and (max-width: 899px) {
+  .florence-layout { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); column-gap: 2rem; }
+  .florence-label { grid-template-columns: 100px minmax(0, 1fr); gap: 1rem; }
+}
+@media (max-width: 699px) {
+  .florence-section { padding-block: 3rem; }
+  .florence-layout { grid-template-columns: 1fr; grid-template-areas: "heading" "portrait" "content"; gap: 1.5rem; }
+  .florence-heading h2 { max-width: 23ch; }
+  .florence-portrait { max-width: none; }
+  .florence-qualifications { margin-top: 1.5rem; }
+  .florence-label { grid-template-columns: 112px minmax(0, 1fr); gap: 1rem; }
+}

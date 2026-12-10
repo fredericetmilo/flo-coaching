@@ -1,0 +1,55 @@
+/* V2.2 : nouvelles formules, sans effet sur les autres sections. */
+.monthly-formulas { margin-top: clamp(2rem, 5vw, 4rem); scroll-margin-top: 2rem; }
+.monthly-plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+.monthly-plan {
+  display: grid;
+  grid-template-rows: minmax(3.2em, auto) auto minmax(3.2em, auto) 1fr auto;
+  align-content: start;
+  min-width: 0;
+  padding: clamp(1.25rem, 2.2vw, 2rem);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+  background: var(--aqua-light);
+  color: var(--navy);
+}
+.monthly-plan h4 { font-size: 1.25rem; line-height: 1.5; margin: 0; overflow-wrap: anywhere; }
+.plan-price { margin-block: .75rem; white-space: normal; font-size: 1rem; line-height: 1.4; }
+.plan-price strong { font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 700; }
+.plan-tagline { font-weight: 700; line-height: 1.5; }
+.monthly-plan ul { margin: 1rem 0; padding-inline-start: 1.15rem; }
+.monthly-plan li { padding-inline-start: .2rem; line-height: 1.6; overflow-wrap: anywhere; }
+.monthly-plan li + li { margin-top: .5rem; }
+.plan-note { margin: 0; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .9375rem; line-height: 1.6; }
+.monthly-commitment { margin-block: 1.25rem 1.75rem; font-size: 1rem; font-weight: 700; line-height: 1.65; }
+.one-off-plan { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem; padding: 1.5rem; border: 1px solid var(--rule); border-radius: var(--radius); }
+.one-off-plan h3, .plan-invitation h3 { margin: 0; font-size: 1.25rem; line-height: 1.5; }
+.one-off-plan h3 + p { margin-top: .5rem; }
+.one-off-note { margin-top: .5rem; font-size: .9375rem; color: var(--muted); }
+.plan-invitation { margin-top: 2rem; }
+.plan-invitation > p { margin-top: .75rem; }
+.plan-invitation .button { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; text-decoration: none; }
+@media (max-width: 899px) {
+  .monthly-plans { grid-template-columns: minmax(0, 1fr); }
+  .monthly-plan { grid-template-rows: auto; }
+}
+@media (max-width: 599px) {
+  .one-off-plan { grid-template-columns: minmax(0, 1fr); gap: .5rem; }
+}
+
+/* V2.4.1 : séparation des offres et mise en avant sans décalage. */
+.monthly-plans-title {
+  text-align: center;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.4;
+  margin: 2rem 0 1.5rem;
+  color: var(--navy);
+}
+.monthly-plan-featured { position: relative; border-color: transparent; }
+.monthly-plan-featured::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border: 2px solid var(--aqua-plan-border);
+  border-radius: inherit;
+  pointer-events: none;
+}

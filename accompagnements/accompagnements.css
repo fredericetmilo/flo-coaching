@@ -1,0 +1,33 @@
+/* Page des accompagnements complémentaires uniquement. */
+.wellbeing-intro { padding-block: clamp(3rem, 7vw, 6rem); background: var(--aqua-light); }
+.wellbeing-intro h1 { max-width: 20ch; }
+.wellbeing-intro .container > p:last-child { max-width: 60ch; margin-top: 1.25rem; font-size: 1.125rem; }
+.wellbeing-service { padding-block: clamp(2.5rem, 6vw, 5rem); background: #fff; }
+.wellbeing-service + .wellbeing-service { border-top: 1px solid var(--rule); }
+.wellbeing-layout { display: grid; align-items: center; gap: clamp(1.75rem, 5vw, 5rem); }
+.wellbeing-copy, .wellbeing-photo { min-width: 0; }
+.wellbeing-copy h2 { margin-top: .75rem; overflow-wrap: anywhere; }
+.wellbeing-copy > p:not(.eyebrow) { margin-top: 1rem; }
+.wellbeing-photo { margin: 0; }
+.wellbeing-photo img { width: 100%; height: auto; border-radius: var(--radius); }
+.wellbeing-placeholder {
+  display: grid; place-items: center; aspect-ratio: 4 / 3;
+  background: var(--aqua-light); color: var(--navy);
+  border: 1px dashed var(--rule); border-radius: var(--radius);
+  padding: 1.5rem; text-align: center;
+}
+.wellbeing-placeholder figcaption { font-size: 1rem; font-weight: 700; }
+.wellbeing-placeholder span { display: block; font-size: .9375rem; font-weight: 400; margin-top: .5rem; }
+.wellbeing-contact { padding-block: clamp(2.5rem, 6vw, 5rem); background: var(--aqua-light); }
+.wellbeing-contact h2 { max-width: 28ch; }
+.wellbeing-contact p { margin-top: 1rem; }
+.wellbeing-contact .button { display: inline-flex; align-items: center; justify-content: center; max-width: 100%; text-decoration: none; }
+.wellbeing-medical { font-size: .9375rem; color: var(--muted); }
+@media (min-width: 900px) {
+  .wellbeing-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); }
+  .wellbeing-photo { grid-column: 1; grid-row: 1; }
+  .wellbeing-copy { grid-column: 2; grid-row: 1; }
+  .wellbeing-reverse .wellbeing-layout { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+  .wellbeing-reverse .wellbeing-photo { grid-column: 2; }
+  .wellbeing-reverse .wellbeing-copy { grid-column: 1; }
+}
