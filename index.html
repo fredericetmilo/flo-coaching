@@ -23,6 +23,28 @@
   <link rel="stylesheet" href="assets/navigation.css">
   <link rel="stylesheet" href="assets/motion.css">
   <script src="assets/motion.js" defer></script>
+  <style>
+    /* V2.6.1 : styles limités au tableau et au contenu des conditions. */
+    #parrainage .referral-conditions > p,
+    #parrainage .referral-conditions > h3 { margin-top: 1rem; }
+    #parrainage .referral-cumulative-table {
+      width: 100%; table-layout: fixed; border-collapse: collapse;
+      margin-block: 1rem; font-size: .9375rem; line-height: 1.5; color: var(--navy);
+    }
+    #parrainage .referral-cumulative-table th,
+    #parrainage .referral-cumulative-table td {
+      padding: .65rem clamp(.25rem, 1vw, .75rem);
+      text-align: left; vertical-align: top; overflow-wrap: anywhere;
+      border-bottom: 1px solid var(--rule);
+    }
+    #parrainage .referral-cumulative-table thead { background: var(--aqua-light); }
+    #parrainage .referral-cumulative-table tbody th { font-weight: 400; }
+    #parrainage .referral-cumulative-table td:last-child { white-space: nowrap; }
+    #parrainage .referral-table-caption {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -335,27 +357,47 @@
       <div class="container">
         <p class="eyebrow">07 · Parrainage</p>
         <h2 id="referral-title">Le bien-être, ça se partage.</h2>
-        <p class="referral-intro">Vous appréciez votre accompagnement avec Florence ? Recommandez-la à un proche et profitez tous les deux d'un avantage.</p>
+        <p class="referral-intro">Faites découvrir le coaching à votre entourage et bénéficiez tous les deux d'un avantage grâce à mon offre de parrainage.</p>
         <div class="referral-benefits">
           <div class="referral-benefit">
             <h3>Pour vous</h3>
-            <p class="referral-amount"><strong>10 € par mois pendant 3 mois</strong></p>
-            <p>Pour chaque nouveau client parrainé.</p>
-            <p class="referral-cap"><strong>Réductions cumulables jusqu’à 20 € par mois.</strong></p>
+            <p class="referral-amount"><strong>10 € / mois</strong></p>
+            <p>Pendant 3 mois pour chaque nouveau filleul engagé.</p>
+            <p class="referral-cap">Chaque nouveau parrainage validé prolonge votre réduction de 3 mois supplémentaires.</p>
           </div>
           <div class="referral-benefit">
             <h3>Pour votre proche</h3>
-            <p class="referral-amount"><strong>10 € sur son premier mois</strong></p>
-            <p>Pour tout nouvel accompagnement de 3 mois minimum.</p>
+            <p class="referral-amount"><strong>10 € offerts</strong></p>
+            <p>Sur votre premier mois d’accompagnement.</p>
+            <p>Offre réservée aux nouveaux clients souscrivant à un accompagnement de 3 mois minimum.</p>
           </div>
         </div>
         <details class="referral-conditions">
           <summary>Conditions du parrainage</summary>
+          <p><strong>Offre valable à compter du 1er décembre 2026.</strong></p>
+          <h3>Comment cumuler vos avantages ?</h3>
+          <p>Chaque nouveau filleul engagé vous permet de prolonger votre réduction mensuelle de 10 € pendant 3 mois supplémentaires.</p>
+          <table class="referral-cumulative-table">
+            <caption class="referral-table-caption">Cumul des avantages du parrain</caption>
+            <thead>
+              <tr><th scope="col">Nombre de filleuls</th><th scope="col">Durée de la réduction</th><th scope="col">Avantage total</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">1</th><td>3 mois</td><td><strong>30 €</strong></td></tr>
+              <tr><th scope="row">2</th><td>6 mois</td><td><strong>60 €</strong></td></tr>
+              <tr><th scope="row">3</th><td>9 mois</td><td><strong>90 €</strong></td></tr>
+              <tr><th scope="row">4</th><td>12 mois</td><td><strong>120 €</strong></td></tr>
+            </tbody>
+          </table>
+          <h3>Conditions de l'offre</h3>
           <ul>
-            <li>Le filleul doit être un nouveau client, souscrire un accompagnement d’au moins 3 mois et être associé à un seul parrain.</li>
-            <li>Après validation de l’inscription du filleul, chaque parrainage ouvre droit à trois mensualités de réduction pour le parrain, uniquement sur ses mensualités d’accompagnement effectivement dues.</li>
-            <li>Le cumul est plafonné à 20 € par mois. Les réductions ne sont pas versées en espèces et la part qui dépasse le plafond n’est pas reportée.</li>
+            <li>Le filleul doit être un nouveau client.</li>
+            <li>Il doit souscrire à une formule avec un engagement minimum de 3 mois.</li>
+            <li>La réduction du parrain est accordée uniquement après confirmation de l'engagement du filleul.</li>
+            <li>Chaque nouveau parrainage validé prolonge la période de réduction de 3 mois.</li>
+            <li>La réduction est appliquée sur les mensualités de coaching et n'est pas convertible en espèces.</li>
           </ul>
+          <p>Vous êtes recommandé par un proche ? Contactez Florence en précisant le nom de votre parrain.</p>
         </details>
         <p class="referral-action">
           <a class="button" href="contact/?motif=parrainage">Profiter du parrainage</a>
